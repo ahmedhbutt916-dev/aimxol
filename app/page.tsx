@@ -56,7 +56,7 @@ const AetherAI = () => {
   );
 };
 
-const OverviewPage = ({ setActivePage }) => {
+const OverviewPage = ({ setActivePage }: { setActivePage: (page: string) => void }) => {
   return (
     <motion.div
       initial={{ opacity: 0 }}
