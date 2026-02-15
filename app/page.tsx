@@ -359,7 +359,7 @@ const ContactPage = () => {
               <div>
                 <textarea
                   placeholder="Your Message"
-                  rows={4}"
+                  rows={4}
                   onFocus={() => setFocusedField('message')}
                   onBlur={() => setFocusedField(null)}
                   className="w-full bg-transparent border-b-2 border-slate-800 py-4 text-lg text-white placeholder-slate-500 focus:outline-none resize-none transition-all duration-300"
