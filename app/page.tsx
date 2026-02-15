@@ -227,7 +227,7 @@ const ProductsPage = () => {
 };
 
 const ContactPage = () => {
-  const [focusedField, setFocusedField] = useState(null);
+  const [focusedField, setFocusedField] = useState<string | null>(null);
   const [formData, setFormData] = useState({ name: '', email: '', company: '', message: '' });
   const [status, setStatus] = useState('idle'); // idle | loading | success | error
 
